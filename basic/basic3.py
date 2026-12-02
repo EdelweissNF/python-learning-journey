@@ -1,0 +1,47 @@
+#input here
+#obrolan 1
+msg = input()
+msg2 = input()
+msg3 = input()
+msg4 = input()
+msg5 = input()
+msg6 = input()
+
+#rudolf check komputer/bloomberg
+msg7 = input()
+cs = float(input())
+csp = int(input())
+cs2 = float(input())
+csp2 = float(input())
+cs3 = float(input())
+csp3 = float(input())
+cs4 = float(input())
+csp4 = int(input())
+vol = (cs * csp)
+vol2 = (cs2 * csp2)
+vol3 = (cs3 * csp3)
+vol4 = (cs4 * csp4)
+kap_market = (vol + vol2 + vol3 + vol4)
+
+#output obrolan 1
+print("=== In Morning ===")
+print ("Kim Jiwon:  ", msg)
+print ("Rudolf:  ", msg2)
+print ("Kim Jiwon:  ", msg3)
+print ("Rudolf:  ", msg4)
+print ("Rudolf:  ", msg5)
+print ("Kim Jiwon:  ", msg6)
+print ("— Rudolf melakukan kebiasaannya mengecek bloomberg terminal dan Jiwon bersiap-siap.")
+
+#output rckb
+print("Rudolf:  ", msg7)
+print("====================================")
+print("Bitcoin:", cs, "$")
+print("Aktivitas Market (BTC$):", csp, " 2,7%↑")
+print("Gold:", cs2, "$")
+print("Aktivitas Market (GOLD$):", csp2, " 1,6%↑")
+print("Ethereum:", cs3, "$")
+print("Aktivitas Market (ETH$):", csp3, " 6,6%↑")
+print("Nebula:", cs4, "$")
+print("Aktivitas Market (NEB$)", csp4, " 4,1%↑")
+print("Kap Pasar:", kap_market, "5,9%↑")
