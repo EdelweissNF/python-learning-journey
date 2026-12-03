@@ -4,6 +4,10 @@
 
 **Learn · Build · Improve**
 
+<p align="center">
+  <img src="./file_000000008600821188a3d20a8017b68c.png" alt="Python Learning Journey" width="100%" />
+</p>
+
 ---
 
 ## About Me
