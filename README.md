@@ -39,7 +39,7 @@ I'm a high-school student in my final stretch before graduation, currently learn
 
 - [x] Python basics: syntax, variables, input/output
 - [x] Comparison operators and Boolean logic
-- [ ] Conditional statements (`if`, `elif`, `else`)
+- [x] Conditional statements (`if`, `elif`, `else`)
 - [x] Loops (`for`, `while`) — currently practicing and strengthening the logic
 - [x] Data structures — currently exploring the fundamentals
 - [ ] Functions
