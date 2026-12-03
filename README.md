@@ -1,86 +1,98 @@
 # Python Learning Journey
 
-> A public record of my process of learning Python — from basic syntax to building useful programs.
->
-> **Learn → Practice → Build → Test → Improve.**
+> Dokumentasi perjalanan belajar Python dan proses membangun portofolio — satu langkah, satu konsep, satu eksperimen dalam satu waktu.
 
-This repository documents my actual progress. It includes exercises, experiments, mistakes, and revisions. The goal is not to make every piece of code look perfect; the goal is to make learning visible.
+**Learn · Build · Improve**
+
+---
+
+## About Me
+
+Hi, I'm **Edel** — you can also call me **Edelweiss**.
+
+I'm a high-school student in my final stretch before graduation, currently learning programming and building my skills through practice and small experiments.
+
+- **Current setup:** Coding on a mobile phone only — no PC or laptop for now.
+- **Focus:** Understanding programming fundamentals, strengthening logical thinking, and gradually building practical projects.
+- **Purpose:** This repository is my learning archive and a growing portfolio. It records what I actually write, test, understand, and improve — including mistakes.
+
+> I don't want to rush through a roadmap just to say I've reached the end. I'd rather understand what I'm learning and strengthen my logic along the way.
 
 ---
 
 ## Quick Navigation
 
+- [About Me](#about-me)
 - [Learning Roadmap](#learning-roadmap)
 - [Repository Structure](#repository-structure)
 - [Learning Log](#learning-log)
-- [How I Practice](#how-i-practice)
+- [Tools & Resources](#tools--resources)
+- [Other Portfolio](#other-portfolio)
+
+---
 
 ## Learning Roadmap
 
-- [x] Basic syntax and input/output
-- [x] Comparison operators and Boolean logic — initial practice
+- [x] Python basics: syntax, variables, input/output
+- [x] Comparison operators and Boolean logic
 - [ ] Conditional statements (`if`, `elif`, `else`)
-- [ ] Loops (`for`, `while`)
-- [ ] Data structures (list, tuple, dictionary, set)
+- [x] Loops (`for`, `while`) — currently practicing and strengthening the logic
+- [x] Data structures — currently exploring the fundamentals
 - [ ] Functions
 - [ ] Error handling and debugging
 - [ ] Object-oriented programming
 - [ ] Small practical projects
 
-*The checklist reflects topics explored, not mastery. I will update it as I gain a stronger understanding.*
+**A note about progress:** The checkboxes mean that I've reached and started exploring a topic, not that I've mastered it. My priority is to sharpen my logical thinking, understand the concepts properly, and practice until I can use them with confidence. Progress is not a race to finish the list.
+
+---
 
 ## Repository Structure
 
-| Folder | What you'll find |
+This structure is still evolving. Folders may be reorganized or expanded as my learning progresses.
+
+| Folder | Current contents |
 |---|---|
 | [basic/](./basic/) | Early Python fundamentals and basic exercises |
-| [conditions/](./conditions/) | Comparison, Boolean logic, and condition-related practice |
-| [control-flows/](./control-flows/) | Experiments with loops and program flow |
+| [conditions/](./conditions/) | Comparison operators, Boolean logic, and condition-related practice |
+| [control-flows/](./control-flows/) | Loop experiments and control-flow exercises |
+
+---
 
 ## Learning Log
 
-<details>
-<summary><strong>Comparison Logic — checking number ranges</strong></summary>
+*Entries will be added here as I document exercises, discoveries, mistakes, and things I learn from reviewing my own code.*
 
-**File:** [conditions/comparison_logic.py](./conditions/comparison_logic.py)
+---
 
-A small exercise using comparison operators (`>`, `<`) and logical operators (`and`, `or`) to test a user-input number against two ranges.
+## Tools & Resources
 
-**What I practiced**
-- Converting user input with `float()`
-- Comparing a value and storing Boolean results
-- Combining conditions with `and` and `or`
+These are some of the tools and learning resources I use. The list may change as I explore other options.
 
-**What I learned from reviewing the attempt**
+**Coding & practice**
+- [Pydroid 3](https://play.google.com/store/apps/details?id=ru.iiec.pydroid3) — writing and running Python on mobile
+- [SoloLearn](https://www.sololearn.com/) — lessons and coding practice
+- [Hypersheets](https://learnhypersheets.com/) — learning and experimenting with programming
 
-The first range uses `and`, which is appropriate when both conditions must be true:
+**AI assistants**
+- [ChatGPT](https://chatgpt.com/)
+- [Gemini](https://gemini.google.com/)
+- [Claude](https://claude.ai/)
+- [Grok](https://grok.com/)
 
-```python
-masukan > 0 and masukan < 5
-```
+**Video learning**
+- [Kelas Terbuka](https://www.youtube.com/@KelasTerbuka) — programming lessons and explanations
 
-The second range currently uses `or`:
+I also use other tools when they help with a particular task. Tools are support; the important part is still learning, writing code, testing, and understanding the result.
 
-```python
-masukan > 8 or masukan < 11
-```
+---
 
-This condition is always true for any real number: values at or below 8 satisfy the second part, while values above 8 satisfy the first part. If the intention is to check whether a number is between 8 and 11, the logical operator should be `and`.
+## Other Portfolio
 
-I am keeping this first attempt as part of the learning record rather than silently replacing it. Understanding why a condition behaves unexpectedly is part of the process.
-
-</details>
-
-## How I Practice
-
-1. Learn one concept.
-2. Write code myself before looking at a complete solution.
-3. Test different inputs, including edge cases.
-4. Review errors and identify the reason behind them.
-5. Keep useful attempts and improve them over time.
+- **Hypersheets profile:** [EdelweissNF](https://learnhypersheets.com/profile/EdelweissNF?ref=EdelweissNF&src=profile)
 
 ---
 
 **Status:** Learning in progress.
 
-*This repository is a work in progress. Expect rough experiments — that's the point.*
+*This repository is a work in progress. The structure, roadmap, and contents will grow as I keep learning.*
